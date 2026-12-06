@@ -1,4 +1,5 @@
 ﻿using System;
+using System.Diagnostics;
 
 namespace Gedaq.Common.Attributes
 {
@@ -6,6 +7,7 @@ namespace Gedaq.Common.Attributes
     /// An attribute for specifying the alias to be used in the SQL query or the order of the property in the query. Ordinal access takes precedence over named access if specified, as it provides faster access.
     /// </summary>
     /// <seealso href="https://github.com/SoftStoneDevelop/Gedaq.DbConnection/blob/main/Documentation/Alias.md"/>
+    [Conditional("INCLUDE_GENERATOR_ATTRIBUTES")]
     [AttributeUsage(AttributeTargets.Property, AllowMultiple = false)]
     public sealed class AliasAttribute : Attribute
     {

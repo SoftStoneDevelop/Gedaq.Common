@@ -6,7 +6,9 @@ namespace Gedaq.Common.Enums
     public enum QueryType
     {
         Read = 1,
-        NonQuery = 2,
-        Scalar = 4
+
+        NonQuery = 1 << 1,
+
+        Scalar = 1 << 2
     }
 }

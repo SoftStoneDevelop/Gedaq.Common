@@ -1,4 +1,5 @@
 ﻿using System;
+using System.Diagnostics;
 
 namespace Gedaq.Common.Attributes
 {
@@ -6,6 +7,7 @@ namespace Gedaq.Common.Attributes
     /// An attribute indicating the presence of dummy parts in the request
     /// </summary>
     /// <seealso href="https://github.com/SoftStoneDevelop/Gedaq.DbConnection/blob/main/Documentation/QueryFormat.md"/>
+    [Conditional("INCLUDE_GENERATOR_ATTRIBUTES")]
     [AttributeUsage(AttributeTargets.Class | AttributeTargets.Struct | AttributeTargets.Method, AllowMultiple = true)]
     public sealed class QueryFormatAttribute : Attribute
     {

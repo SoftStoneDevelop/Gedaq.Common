@@ -6,6 +6,7 @@ namespace Gedaq.Common.Enums
     public enum MethodType
     {
         Sync = 1,
-        Async = 2
+
+        Async = 1 << 1
     }
 }

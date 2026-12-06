@@ -1,4 +1,5 @@
 ﻿using System;
+using System.Diagnostics;
 
 namespace Gedaq.Common.Attributes
 {
@@ -6,6 +7,7 @@ namespace Gedaq.Common.Attributes
     /// An attribute that specifies the prefix that will be used for all alias properties in this class when reading data from a database row.
     /// </summary>
     /// <seealso href="https://github.com/SoftStoneDevelop/Gedaq.DbConnection/blob/main/Documentation/AliasPrefix.md"/>
+    [Conditional("INCLUDE_GENERATOR_ATTRIBUTES")]
     [AttributeUsage(AttributeTargets.Class, AllowMultiple = false)]
     public sealed class AliasPrefixAttribute : Attribute
     {
